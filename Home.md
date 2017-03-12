@@ -21,6 +21,9 @@
 [[/plugin_png/checkout_qrcode.png]]
 ## Checkout with My_wallet QR-code version 1.0 ##
 
+[[/plugin_png/checkout_qrcode_v2.png]]
+## Checkout with My_wallet QR-code vesion 2.0.  43% smaller data than V1.0##
+
 [[/plugin_png/my_wallet.png]]
 ## link brings up my_wallet with entries filled in ##
 
