@@ -18,6 +18,9 @@
 [[/plugin_png/confirm_order.png]]
 ## Customer clicks link to my_wallet to make payment ##
 
+[[/plugin_png/checkout_qrcode.png]]
+## Checkout with My_wallet QR-code version 1.0 ##
+
 [[/plugin_png/my_wallet.png]]
 ## link brings up my_wallet with entries filled in ##
 
