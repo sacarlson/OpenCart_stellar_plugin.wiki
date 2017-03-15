@@ -4,13 +4,13 @@
 ## Select Extension from admin login ##
 
 [[/plugin_png/select_payment_list.png]]
-## From extensions select payments ##
+## From admin extensions select payments ##
 
 [[/plugin_png/admin_enable_stellar.png]]
-## Install and then edit Stellar.org Network Payment plugin ##
+## Install and then admin edit Stellar.org Network Payment plugin ##
 
-[[/plugin_png/admin_setup_plugin.png]]
-## Enter settings for Stellar.org Network Payment and save ##
+[[/plugin_png/admin_setup_plugin_v2.png]]
+## Admin enters settings for Stellar.org Network Payment and save ##
 
 [[/plugin_png/user_selects_payment_m2.png]]
 ## Customer selects Stellar Network Payment at checkout ##
@@ -18,11 +18,8 @@
 [[/plugin_png/confirm_order.png]]
 ## Customer clicks link to my_wallet to make payment ##
 
-[[/plugin_png/checkout_qrcode.png]]
-## Checkout with added My_wallet QR-code version 1.0 ##
-
-[[/plugin_png/checkout_qrcode_v2.png]]
-## Checkout with added My_wallet QR-code vesion 2.0.  43% smaller data than V1.0##
+[[/plugin_png/checkout_button.png]]
+## Checkout with new "PAY" button and Version 2.0 QR-code 43% smaller data than V1.0 ##
 
 [[/plugin_png/my_wallet.png]]
 ## link brings up my_wallet with entries filled in ##
