@@ -1,28 +1,31 @@
-# Screen Shots OpenCart with Stellar plugin #
+# Screen Shots OpenCart with Stellar plugin setup and usage #
+
+### After plugin files are installed, login to admin of OpenCart to do plugin setup ###
 
 [[/plugin_png/select_extension.png]]
-## Select Extension from admin login ##
+## After Admin login, Select Extension  ##
 
 [[/plugin_png/select_payment_list.png]]
-## From admin extensions select payments ##
+## From extensions select payments ##
 
 [[/plugin_png/admin_enable_stellar.png]]
 ## Install and then admin edit Stellar.org Network Payment plugin ##
 
 [[/plugin_png/admin_setup_plugin_v2.png]]
-## Admin enters settings for Stellar.org Network Payment and save ##
+## Enters settings for Stellar.org Network Payment and save ##
 
 [[/plugin_png/user_selects_payment_m2.png]]
 ## Customer selects Stellar Network Payment at checkout ##
 
-[[/plugin_png/confirm_order.png]]
-## Customer clicks link to my_wallet to make payment ##
 
-[[/plugin_png/checkout_button.png]]
-## Checkout with new "PAY" button and Version 2.0 QR-code 43% smaller data than V1.0 ##
+[[/plugin_png/checkout_qrcodev2.1.png]]
+## AT Checkout Click "PAY" button or scan QR-cod with a wallet that supports stellar.org QR-code V1.0 - V2.2 version selectable at checkout
+
+[[/plugin_png/checkout_qrcode2.2.png]]
+## This is a view of stellar.org QR-code version 2.2 just as a comparison to Version 2.1 shown above, note this version requires more data so better resolution reader camera is required. We recomend using QR-code Version 2.1 for this reason as default ##.
 
 [[/plugin_png/my_wallet.png]]
-## link brings up my_wallet with entries filled in ##
+## link brings up my_wallet with entries pre-filled in, if all looks good click "Send Payment" button ##
 
 [[/plugin_png/order_history.png]]
-## After order payment and comfirm, customer can optionaly check order history ##
+## After order payment and comfirm in store, customer can optionaly check order history, if store recieved funds you will see status of "processed" ##
