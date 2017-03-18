@@ -18,11 +18,11 @@
 ## Customer selects Stellar Network Payment at checkout ##
 
 
-[[/plugin_png/checkout_qrcodev2.1.png]]
-## AT Checkout Click "PAY" button or scan QR-cod with a wallet that supports stellar.org QR-code V1.0 - V2.2 version selectable at checkout
+[[/plugin_png/checkout_qrcode2.1.png]]
+## AT Checkout Click "PAY" button or scan QR-cod with a wallet that supports stellar.org QR-code V1.0 - V2.3 version selectable at checkout
 
-[[/plugin_png/checkout_qrcode2.2.png]]
-## This is a view of stellar.org QR-code version 2.2 just as a comparison to Version 2.1 shown above, note this version requires more data so better resolution reader camera is required. We recomend using QR-code Version 2.1 for this reason as default ##.
+[[/plugin_png/checkout_qrcode2.3.png]]
+## This is a view of stellar.org QR-code version 2.3 just as a comparison to Version 2.1 shown above, note this version requires more data so better resolution reader camera is required. We recomend using QR-code Version 2.1 when posible for this reason as default. V2.3 is needed for the Stargazer wallet app ##.
 
 [[/plugin_png/my_wallet.png]]
 ## link brings up my_wallet with entries pre-filled in, if all looks good click "Send Payment" button ##
