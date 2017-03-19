@@ -18,7 +18,7 @@
 ## New Escrow version admin setup page ##
 
 
-[[/plugin_png//checkout_escrow.png]]
+[[/plugin_png/checkout_escrow.png]]
 ## New Escrow version checkout page ##
 
 
