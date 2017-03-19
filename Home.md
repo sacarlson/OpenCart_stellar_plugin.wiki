@@ -14,9 +14,16 @@
 [[/plugin_png/admin_setup_plugin_v2.png]]
 ## Enters settings for Stellar.org Network Payment and save ##
 
+[[/plugin_png/admin_escrow.png]]
+## New Escrow version admin setup page ##
+
+
+[[/plugin_png//checkout_escrow.png]]
+## New Escrow version checkout page ##
+
+
 [[/plugin_png/user_selects_payment_m2.png]]
 ## Customer selects Stellar Network Payment at checkout ##
-
 
 [[/plugin_png/checkout_qrcode2.1.png]]
 ## AT Checkout Click "PAY" button or scan QR-cod with a wallet that supports stellar.org QR-code V1.0 - V2.3 version selectable at checkout
